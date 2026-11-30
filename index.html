@@ -19,9 +19,12 @@
     <link rel="canonical" href="https://angelgamcr.github.io/Portafolio/" />
     
     <!-- Íconos (ruta relativa para que funcione en /Portafolio/) -->
-    <link rel="icon" type="image/png" sizes="500x500" href="./logo.png" />
-    <link rel="apple-touch-icon" href="./logo.png" />
-  
+    <link rel="icon" type="image/png" sizes="192x192" href="/Portafolio/favicon.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="/Portafolio/favicon.png" />
+    
+    <!-- Carga background al cargar html para no esperar los estilos y mejorar Search Google Console -->
+    <link rel="preload" as="image" href="/Portafolio/background01.webp" type="image/webp" />
+
     <!-- Open Graph (Vista previa al compartir en LinkedIn, WhatsApp, etc.) -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Angel Gamboa" />
@@ -77,7 +80,7 @@
               "mainEntityOfPage": {
                 "@id": "https://angelgamcr.github.io/Portafolio/#profilepage"
               },
-              "image": "https://angelgamcr.github.io/Portafolio/profile.png",
+              "image": "https://angelgamcr.github.io/Portafolio/profile.webp",
               "description": "Portafolio profesional de Angel Gamboa, Ingeniero en Software y Desarrollador Web Full Stack en Costa Rica especializado en React, TypeScript, Node.js y Java Spring Boot.",
               "jobTitle": [
                 "Ingeniero en Computación",

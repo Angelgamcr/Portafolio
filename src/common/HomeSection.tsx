@@ -15,7 +15,7 @@ export function HomeSection() {
     <SectionLayout
       id="home"
       className="relative"
-      backgroundUrl={"profileBackground01.jpg"}
+      backgroundUrl={"profileBackground01.webp"}
       backgroundScrollable={true}
     >
       <div className="flex flex-col md:flex-row items-center text-center md:text-start gap-12">
@@ -66,7 +66,9 @@ export function HomeSection() {
         <div className="flex-1 flex justify-center">
           <div className="inline-block rounded-full overflow-hidden w-[256px] h-[256px] border-4 border-slate-200 border-slate-700 shadow-inner">
             <img 
-              src="profile.png" 
+              alt={"Angel Gamboa"}
+              fetchpriority="high"
+              src="profile.webp" 
               width={256} 
               height={256} 
               className="object-cover w-full h-full"

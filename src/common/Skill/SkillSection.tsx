@@ -10,7 +10,7 @@ export function SkillSection() {
   return (
     <SectionLayout
       id="skills"
-      backgroundUrl={"background.png"}
+      backgroundUrl={"background.webp"}
       backgroundScrollable={false}
       className="bg-white dark:bg-slate-800/50 transition-colors duration-300"
     >
