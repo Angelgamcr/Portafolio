@@ -18,13 +18,9 @@ export function HomeSection() {
       backgroundUrl={"profileBackground01.webp"}
       backgroundScrollable={true}
     >
-      <div className="flex flex-col md:flex-row items-center text-center md:text-start gap-12">
+      <div className="flex flex-col-reverse md:flex-row items-center text-center md:text-start gap-6 md:gap-12">
         <div className="flex-1 space-y-6">
-          <div className="inline-block">
-            <span className="bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 px-4 py-2 rounded-full text-sm font-semibold">
-              {t("hero.badge")}
-            </span>
-          </div>
+       
           <h1 className="text-5xl md:text-6xl font-bold text-white leading-tight">
             {t("hero.title")}
           </h1>
@@ -63,7 +59,7 @@ export function HomeSection() {
             <Code2 size={120} className="text-white" />
           </div>
         </div> */}
-        <div className="flex-1 flex justify-center">
+        <div className="flex flex-1 flex-col justify-center items-center gap-6">
           <div className="inline-block rounded-full overflow-hidden w-[256px] h-[256px] border-4 border-slate-200 border-slate-700 shadow-inner">
             <img 
               alt={"Angel Gamboa"}
@@ -73,6 +69,11 @@ export function HomeSection() {
               height={256} 
               className="object-cover w-full h-full"
             />
+          </div>
+          <div className="inline-block">
+            <span className="bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 px-4 py-2 rounded-full text-sm font-semibold">
+              {t("hero.badge")}
+            </span>
           </div>
         </div>
       </div>

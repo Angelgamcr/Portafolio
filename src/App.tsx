@@ -1,5 +1,6 @@
 import { downloadFile } from "./libs/downloadPDF";
 import { Header } from "./components/Header";
+import { Footer } from "./components/Footer";
 import { AboutSection } from "./common/AboutSection";
 import { ExperienceSection } from "./common/Experience/ExperienceSection";
 import { SkillSection } from "./common/Skill/SkillSection";
@@ -34,6 +35,10 @@ function App() {
 
         {/* Contact CTA */}
         <ContactSection downloadFile={downloadFile} />
+
+        {/* Footer */}
+        <Footer />
+        
       </div>
     </>
   );

@@ -81,7 +81,10 @@
     "subtitle": "Colaboremos para transformar tu visión en una solución digital escalable y de alto impacto",
     "linkedin": "Conectar en LinkedIn",
     "github": "Ver GitHub",
-    "download": "Descargar CV",
-    "builtWith": "Construido con React + TypeScript + Tailwind CSS"
+    "download": "Descargar CV"
+  },
+  "footer": {
+    "builtWith": "Construido con React + TypeScript + Tailwind CSS + Vite.",
+    "rightsReserved": "Todos los derechos reservados."
   }
 }

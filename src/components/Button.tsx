@@ -32,7 +32,7 @@ export function Button({ children, tag = "button", onClick, href, color }: Butto
                 <button
                     onClick={onClick}
                     className={`${color ? color : ButtonColor.LIGHT} 
-                         px-8 py-3 rounded-lg font-semibold transition flex items-center gap-2 transition shadow-lg hover:shadow-xl`}
+                         px-8 py-3 rounded-lg font-semibold transition flex items-center justify-center gap-2 transition shadow-lg hover:shadow-xl`}
                 >
                     {children}
                 </button>

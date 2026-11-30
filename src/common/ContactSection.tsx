@@ -1,4 +1,4 @@
-import { Download, Github, Linkedin, Mail } from "lucide-react";
+import { Download, Github, Linkedin } from "lucide-react";
 import { useAppStore } from "@/hooks/useAppStore";
 import SectionLayout from "@/components/SectionLayout";
 import { Button, ButtonColor } from "@/components/Button";
@@ -23,7 +23,7 @@ export function ContactSection({ downloadFile }: ContactSectionProps) {
         {t("contact.subtitle")}
       </p>
 
-      <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12">
+      <div className="flex flex-col sm:flex-row gap-4 justify-center">
 
         {/* Boton de Github */}
         <Button
@@ -56,40 +56,6 @@ export function ContactSection({ downloadFile }: ContactSectionProps) {
 
       </div>
 
-      <div className="border-t border-slate-700 dark:border-slate-800 pt-8 space-y-4">
-        <div className="flex flex-col sm:flex-row gap-6 justify-center items-center text-slate-300 dark:text-slate-400">
-          <a
-            href="mailto:angelgamcr@gmail.com"
-            className="flex items-center gap-2 hover:text-white transition"
-          >
-            <Mail size={20} />
-            angelgamcr@gmail.com
-          </a>
-          <span className="hidden sm:block">•</span>
-
-          <a
-            href="tel:+50686456671"
-            className="flex items-center gap-2 hover:text-white transition"
-          >
-            <svg
-              width="20"
-              height="20"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-            >
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
-            </svg>
-            +506 8645 6671
-          </a>
-          <span className="hidden sm:block">•</span>
-          <span>Costa Rica</span>
-        </div>
-        <p className="text-slate-400 dark:text-slate-500 text-sm">
-          {t("contact.builtWith")}
-        </p>
-      </div>
     </SectionLayout>
   );
 }

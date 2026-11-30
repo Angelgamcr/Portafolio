@@ -127,6 +127,7 @@ export function Header() {
           {
             SECTION_IDS.map((name) =>
               <button
+                key={'mobile-section-id-' + name}
                 onClick={() => scrollToSection(name)}
                 className={`block w-full text-left hover:text-blue-600 dark:hover:text-blue-400 transition py-2${activeId === name ? 'text-blue-600 dark:text-blue-400' : 'text-slate-600 dark:text-slate-300'}`}
               >
