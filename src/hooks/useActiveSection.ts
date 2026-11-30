@@ -4,7 +4,7 @@ import { useAppStore } from './useAppStore';
 const SECTION_IDS = ['home', 'about', 'experience', 'skills', 'education', 'contact'];
 
 export const useActiveSection = () => {
-    const {setMobileMenuOpen} = useAppStore();
+  const {setMobileMenuOpen} = useAppStore();
   const [activeId, setActiveId] = useState('');
 
   useEffect(() => {

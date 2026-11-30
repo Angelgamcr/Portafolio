@@ -48,7 +48,7 @@ export function Footer() {
 			</p>
 
 			<div className="mx-auto flex max-w-5xl flex-col">
-				<p className="text-sm">
+				<p className="text-sm text-slate-200 dark:text-slate-300">
 				© 2025-{currentYear} Ángel Gamboa. {t("footer.rightsReserved")}
 				</p>	
 			</div>
