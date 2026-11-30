@@ -30,12 +30,104 @@
   
     <!-- Nombre del sitio para Google Search -->
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "Angel Gamboa",
-        "url": "https://angelgamcr.github.io/Portafolio/"
-      }
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ProfilePage",
+          "@id": "https://angelgamcr.github.io/Portafolio/#profilepage",
+          "url": "https://angelgamcr.github.io/Portafolio/",
+          "name": "Ángel Gamboa | Software Engineer & Full Stack Developer",
+          "inLanguage": ["es", "en"],
+          "isPartOf": {
+            "@id": "https://angelgamcr.github.io/Portafolio/#website"
+          },
+          "mainEntity": {
+            "@id": "https://angelgamcr.github.io/Portafolio/#person"
+          },
+          "about": {
+            "@id": "https://angelgamcr.github.io/Portafolio/#person"
+          },
+          "dateModified": "2026-11-29"
+        },
+        {
+          "@type": "Person",
+          "@id": "https://angelgamcr.github.io/Portafolio/#person",
+          "name": "Ángel Gamboa",
+          "givenName": "Ángel",
+          "familyName": "Gamboa",
+          "alternateName": [
+            "Angel Gamboa",
+            "Ángel Jesús Gamboa Cruz",
+            "Angel Jesus Gamboa Cruz",
+            "angelgamcr"
+          ],
+          "url": "https://angelgamcr.github.io/Portafolio/",
+          "mainEntityOfPage": {
+            "@id": "https://angelgamcr.github.io/Portafolio/#profilepage"
+          },
+          "image": "https://angelgamcr.github.io/Portafolio/profile.png",
+          "description": "Portafolio profesional de Ángel Gamboa (Angel Gamboa), Ingeniero en Computación y Desarrollador Full Stack en Costa Rica especializado en React, TypeScript, Node.js y Java Spring Boot.",
+          "jobTitle": [
+            "Ingeniero en Computación",
+            "Software Engineer",
+            "Full Stack Developer"
+          ],
+          "knowsLanguage": [
+            {
+              "@type": "Language",
+              "name": "Spanish",
+              "alternateName": "es"
+            },
+            {
+              "@type": "Language",
+              "name": "English",
+              "alternateName": "en"
+            }
+          ],
+          "knowsAbout": [
+            "Full Stack Development",
+            "Software Engineering",
+            "React",
+            "TypeScript",
+            "Node.js",
+            "Java Spring Boot",
+            "PostgreSQL",
+            "SQL Server"
+          ],
+          "alumniOf": {
+            "@type": "CollegeOrUniversity",
+            "name": "Instituto Tecnológico de Costa Rica",
+            "sameAs": "https://www.tec.ac.cr/"
+          },
+          "nationality": {
+            "@type": "Country",
+            "name": "Costa Rica"
+          },
+          "sameAs": [
+            "https://github.com/angelgamcr",
+            "https://www.linkedin.com/in/angelgamcr"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://angelgamcr.github.io/Portafolio/#website",
+          "url": "https://angelgamcr.github.io/Portafolio/",
+          "name": "Ángel Gamboa",
+          "alternateName": [
+            "Angel Gamboa",
+            "Ángel Gamboa - Portafolio"
+          ],
+          "inLanguage": ["es", "en"],
+          "publisher": {
+            "@id": "https://angelgamcr.github.io/Portafolio/#person"
+          },
+          "author": {
+            "@id": "https://angelgamcr.github.io/Portafolio/#person"
+          }
+        }
+      ]
+    }
     </script>
   </head>
   <body>
