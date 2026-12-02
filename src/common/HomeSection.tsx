@@ -63,7 +63,7 @@ export function HomeSection() {
           <div className="inline-block rounded-full overflow-hidden w-[256px] h-[256px] border-4 border-slate-200 border-slate-700 shadow-inner">
             <img 
               alt={"Angel Gamboa"}
-              fetchpriority="high"
+              fetchPriority="high"
               src="profile.webp" 
               width={256} 
               height={256} 

@@ -10,6 +10,8 @@ import { ContactSection } from "./common/ContactSection";
 import { HomeSection } from "./common/HomeSection";
 import { useActiveSection } from "@/hooks/useActiveSection";
 import { ArrowUp } from "lucide-react";
+import { ProjectsShowcase } from "./common/ProjectsShowcase";
+import FeaturedProjects from "./common/FeaturedProjects";
 
 function App() {
   const { activeId, scrollToSection } = useActiveSection();
@@ -32,6 +34,10 @@ function App() {
 
         {/* Navigation */}
         <Header />
+
+        {/* Projects Section */}
+        <ProjectsShowcase />
+        <FeaturedProjects />
 
         {/* About Section */}
         <AboutSection />
