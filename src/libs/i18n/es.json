@@ -103,7 +103,16 @@
     "subtitle": "Colaboremos para transformar tu visión en una solución digital escalable y de alto impacto",
     "linkedin": "Conectar en LinkedIn",
     "github": "Ver GitHub",
-    "download": "Descargar CV"
+    "download": "Descargar CV",
+    "form": {
+      "title": "Contáctame",
+      "name": "Nombre",
+      "email": "Correo",
+      "phone": "Teléfono",
+      "subject": "Asunto",
+      "detail": "Detalle",
+      "submit": "Contactar"
+    }
   },
   "footer": {
     "builtWith": "Construido con React + TypeScript + Tailwind CSS + Vite.",
