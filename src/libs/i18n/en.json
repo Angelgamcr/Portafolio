@@ -16,6 +16,28 @@
     "connectBtn": "Let's Connect",
     "downloadBtn": "Download CV"
   },
+  "featured": {
+    "title": "Projects",
+    "featured": "Featured",
+    "subtitle": "Discover some of the applications and solutions I have developed.",
+    "searchPlaceholder": "Search projects...",
+    "visit": "Visit website",
+    "code": "View code",
+    "empty": "No projects found.",
+    "imageAlt": "Screenshot of {name}",
+    "codeAria": "View code for {name}",
+    "polleraDescription": "Website for a restaurant, presenting its information and offerings.",
+    "landingRestaurantDescription": "Landing page designed to present a restaurant and attract customers.",
+    "bizTrackDescription": "Web application for tracking and managing business activities.",
+    "filters": {
+      "label": "Filter projects",
+      "all": "All",
+      "web": "Web",
+      "fullStack": "Full Stack",
+      "apis": "APIs",
+      "other": "Other"
+    }
+  },
   "about": {
     "title": "About Me",
     "intro1": "Full-Stack Software Engineer with over ",

@@ -10,7 +10,6 @@ import { ContactSection } from "./common/ContactSection";
 import { HomeSection } from "./common/HomeSection";
 import { useActiveSection } from "@/hooks/useActiveSection";
 import { ArrowUp } from "lucide-react";
-import { ProjectsShowcase } from "./common/ProjectsShowcase";
 import FeaturedProjects from "./common/FeaturedProjects";
 
 function App() {
@@ -35,12 +34,11 @@ function App() {
         {/* Navigation */}
         <Header />
 
-        {/* Projects Section */}
-        <ProjectsShowcase />
-        <FeaturedProjects />
-
         {/* About Section */}
         <AboutSection />
+
+        {/* Projects Section */}
+        <FeaturedProjects />
 
         {/* Experience Section */}
         <ExperienceSection />

@@ -16,6 +16,28 @@
     "connectBtn": "Conectemos",
     "downloadBtn": "Descargar CV"
   },
+  "featured": {
+    "title": "Proyectos",
+    "featured": "Destacados",
+    "subtitle": "Descubre algunas de las aplicaciones y soluciones que he desarrollado.",
+    "searchPlaceholder": "Buscar proyecto...",
+    "visit": "Visitar sitio web",
+    "code": "Ver código",
+    "empty": "No se encontraron proyectos.",
+    "imageAlt": "Captura de {name}",
+    "codeAria": "Ver código de {name}",
+    "polleraDescription": "Sitio web para un restaurante, con información y presentación de su oferta.",
+    "landingRestaurantDescription": "Landing page para presentar un restaurante y atraer a sus clientes.",
+    "bizTrackDescription": "Aplicación web para el seguimiento y la gestión de actividades de negocio.",
+    "filters": {
+      "label": "Filtrar proyectos",
+      "all": "Todos",
+      "web": "Web",
+      "fullStack": "Full Stack",
+      "apis": "APIs",
+      "other": "Otros"
+    }
+  },
   "about": {
     "title": "Acerca de mi",
     "intro1": "Ingeniero de Software Full-Stack con más de ",
