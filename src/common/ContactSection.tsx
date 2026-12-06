@@ -1,4 +1,3 @@
-import { useRef } from "react";
 import { Download, Github, Linkedin, Mail, MessageCircle } from "lucide-react";
 import { useAppStore } from "@/hooks/useAppStore";
 import SectionLayout from "@/components/SectionLayout";
@@ -10,7 +9,6 @@ interface ContactSectionProps {
 
 export function ContactSection({ downloadFile }: ContactSectionProps) {
   const { t } = useAppStore();
-  const formRef = useRef<HTMLFormElement>(null);
 
   function getContactMessage(formData: FormData) {
     const subject = String(formData.get("subject"));
@@ -31,25 +29,22 @@ export function ContactSection({ downloadFile }: ContactSectionProps) {
     event.preventDefault();
 
     const { subject, body } = getContactMessage(new FormData(event.currentTarget));
-    const mailto = new URLSearchParams({ subject, body });
+    const submitter = (event.nativeEvent as SubmitEvent).submitter;
 
-    window.location.href = `mailto:angelgamcr@gmail.com?${mailto.toString()}`;
-  }
+    if (submitter?.getAttribute("value") === "whatsapp") {
+      const message = new URLSearchParams({ text: body });
 
-  function handleWhatsAppContact() {
-    const form = formRef.current;
-    if (!form || !form.reportValidity()) {
+      window.open(
+        `https://wa.me/50686456671?${message.toString()}`,
+        "_blank",
+        "noopener,noreferrer"
+      );
       return;
     }
 
-    const { body } = getContactMessage(new FormData(form));
-    const message = new URLSearchParams({ text: body });
+    const mailto = new URLSearchParams({ subject, body });
 
-    window.open(
-      `https://wa.me/50686456671?${message.toString()}`,
-      "_blank",
-      "noopener,noreferrer"
-    );
+    window.location.href = `mailto:angelgamcr@gmail.com?${mailto.toString()}`;
   }
 
   return (
@@ -99,7 +94,6 @@ export function ContactSection({ downloadFile }: ContactSectionProps) {
       </div>
 
       <form
-        ref={formRef}
         onSubmit={handleContactSubmit}
         className="mt-14 mx-auto max-w-2xl rounded-xl border border-slate-200 bg-white p-6 text-left text-slate-900 shadow-xl transition-colors dark:border-slate-700 dark:bg-slate-800 dark:text-slate-100 sm:p-8"
       >
@@ -160,6 +154,8 @@ export function ContactSection({ downloadFile }: ContactSectionProps) {
         <div className="mt-6 flex flex-col sm:flex-row justify-center gap-3">
         <button
           type="submit"
+          name="contactMethod"
+          value="email"
           className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-blue-600 px-8 py-4 font-semibold text-white shadow-lg transition hover:bg-blue-700 hover:shadow-xl sm:w-auto"
         >
           <Mail size={20} />
@@ -169,7 +165,9 @@ export function ContactSection({ downloadFile }: ContactSectionProps) {
         {/* Boton de WhatsApp */}
         <Button
           color={ButtonColor.GREEN}
-          onClick={handleWhatsAppContact}
+          type="submit"
+          name="contactMethod"
+          value="whatsapp"
         >
           <MessageCircle size={20} />
           {t("contact.whatsapp")}

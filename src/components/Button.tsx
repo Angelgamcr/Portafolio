@@ -10,12 +10,15 @@ export enum ButtonColor {
 interface ButtonProps { 
     children: React.ReactNode,
     tag?: "button" | "a",
+    type?: "button" | "submit" | "reset",
     color?: ButtonColor
     onClick?: () => void,
     href?: string,
+    name?: string,
+    value?: string,
 }
 
-export function Button({ children, tag = "button", onClick, href, color }: ButtonProps) {
+export function Button({ children, tag = "button", type = "button", onClick, href, color, name, value }: ButtonProps) {
  
     return (
         <>
@@ -31,7 +34,10 @@ export function Button({ children, tag = "button", onClick, href, color }: Butto
                 </a>
             ) : (
                 <button
+                    type={type}
                     onClick={onClick}
+                    name={name}
+                    value={value}
                     className={`${color ? color : ButtonColor.LIGHT} 
                          px-8 py-3 rounded-lg font-semibold transition flex items-center justify-center gap-2 transition shadow-lg hover:shadow-xl`}
                 >
