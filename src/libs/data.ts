@@ -1,4 +1,3 @@
-import { Code, Code2, Database, Users, Zap } from "lucide-react";
 
 // types.ts
 export interface Certification {
