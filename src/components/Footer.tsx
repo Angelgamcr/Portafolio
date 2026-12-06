@@ -1,6 +1,5 @@
 import {  Mail } from "lucide-react";
 import { useAppStore } from "@/hooks/useAppStore";
-import SectionLayout from "@/components/SectionLayout";
 
 
 export function Footer() {
