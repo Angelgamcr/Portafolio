@@ -42,8 +42,8 @@ export function ContactSection({ downloadFile }: ContactSectionProps) {
       return;
     }
 
-    const mailto = encodeURIComponent(`subject=${subject}&body=${body}`);
-    console.log(mailto); 
+    const mailto = `subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    console.log(mailto);
     window.location.href = `mailto:angelgamcr@gmail.com?${mailto}`;
   }
 
