@@ -23,6 +23,16 @@ interface Project {
 }
 
 const projects: Project[] = [
+    {
+    id: 1,
+    name: "Huddle App",
+    category: "Web",
+    descriptionKey: "featured.huddleDescription",
+    image: "projects/huddle-app.png",
+    technologies: ["React", "TypeScript", "CSS", "Vercel", "Supabase"],
+    demoUrl: "https://v0-huddle-app.vercel.app/",
+    featured: true,
+  },
   {
     id: 2,
     name: "La Pollera",

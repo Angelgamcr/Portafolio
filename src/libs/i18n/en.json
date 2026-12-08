@@ -26,6 +26,7 @@
     "empty": "No projects found.",
     "imageAlt": "Screenshot of {name}",
     "codeAria": "View code for {name}",
+    "huddleDescription": "Real-time group messaging web app where users join interest-based communities, chat with instant notifications, manage group admins, and control their own messages and chat history.",
     "polleraDescription": "Website for a restaurant, presenting its information and offerings.",
     "landingRestaurantDescription": "Landing page designed to present a restaurant and attract customers.",
     "bizTrackDescription": "Web application for tracking and managing business activities.",

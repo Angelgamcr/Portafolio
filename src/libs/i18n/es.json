@@ -26,6 +26,7 @@
     "empty": "No se encontraron proyectos.",
     "imageAlt": "Captura de {name}",
     "codeAria": "Ver código de {name}",
+    "huddleDescription": "Aplicación web de mensajería grupal en tiempo real donde los usuarios se unen a comunidades por intereses, chatean con notificaciones al instante, gestionan administradores y controlan sus propios mensajes e historial.",
     "polleraDescription": "Sitio web para un restaurante, con información y presentación de su oferta.",
     "landingRestaurantDescription": "Landing page para presentar un restaurante y atraer a sus clientes.",
     "bizTrackDescription": "Aplicación web para el seguimiento y la gestión de actividades de negocio.",
