@@ -4,11 +4,11 @@
 | ----------- | -------------------------------------------------------------- |
 | Nombre      | Ángel Jesús Gamboa Cruz                                        |
 | Profesión   | Desarrollador Web Fullstack                                    |
-| Tecnologías | React, Vite, Node.js, TypeScript, PostgreSQL                   |
+| Tecnologías | React, Vite, TypeScript                  |
 | GitHub      | [https://github.com/angelgamcr](https://github.com/angelgamcr) |
 | Correo      | angelgamcr@gmail.com                                           |
 
-# Uso de Github Pages
+# Uso de Github Pages localmente(Obsoleto: Actualmente se usa jekyll para instanciar codigo en github pages)
 
 ## 1️⃣ Instalar la dependencia gh-pages
 

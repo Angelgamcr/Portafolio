@@ -50,7 +50,7 @@ const projects: Project[] = [
     descriptionKey: "featured.bizTrackDescription",
     image: "projects/biztrack.png",
     technologies: ["React", "TypeScript", "Node.js"],
-    demoUrl: "https://biztrack-beta.netlify.app/",
+    demoUrl: "https://biztrack-cr.netlify.app/",
     featured: true,
   },
 ];
