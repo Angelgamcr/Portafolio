@@ -50,7 +50,7 @@ const projects: Project[] = [
     descriptionKey: "featured.landingRestaurantDescription",
     image: "projects/landing-restaurant.png",
     technologies: ["React", "JavaScript", "CSS"],
-    demoUrl: "https://landing-restaurant-tau.vercel.app/",
+    demoUrl: "https://landing-casa-oliva.vercel.app/",
     featured: true,
   },
   {

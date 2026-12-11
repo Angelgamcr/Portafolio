@@ -2,12 +2,18 @@
 interface FloatingButtonProps { 
     children: React.ReactNode,
     onClick?: () => void,
-    className?: string
+    className?: string,
+    positionClassName?: string
 }
-export function FloatingButton({ children, onClick, className }: FloatingButtonProps) {
+export function FloatingButton({
+  children,
+  onClick,
+  className,
+  positionClassName = "right-4 bottom-4",
+}: FloatingButtonProps) {
 
   return (
-		<div className={`fixed bottom-4 right-4 z-50 ${className}`}>
+		<div className={`fixed z-[60] ${positionClassName} ${className}`}>
 			<button
 				onClick={onClick}
 				className="bg-blue-500 dark:bg-blue-600 dark:hover:bg-blue-700 hover:bg-blue-600 text-white p-3 rounded-full shadow-lg transition-colors duration-300"
