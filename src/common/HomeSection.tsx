@@ -1,9 +1,10 @@
-import { Download } from "lucide-react";
-import { useAppStore } from "@/hooks/useAppStore";
+import { Button } from "@/components/Button";
 import SectionLayout from "@/components/SectionLayout";
-import { downloadFile } from "@/libs/downloadPDF";
 import { useActiveSection } from "@/hooks/useActiveSection";
-import { Button, ButtonColor } from "@/components/Button";
+import { useAppStore } from "@/hooks/useAppStore";
+import { downloadFile } from "@/libs/downloadPDF";
+import { ButtonColor } from "@/types/ButtonColors";
+import { Download } from "lucide-react";
 
 
 
@@ -20,7 +21,7 @@ export function HomeSection() {
     >
       <div className="flex flex-col-reverse md:flex-row items-center text-center md:text-start gap-6 md:gap-12">
         <div className="flex-1 space-y-6">
-       
+
           <h1 className="text-5xl md:text-6xl font-bold text-white leading-tight">
             {t("hero.title")}
           </h1>
@@ -42,13 +43,13 @@ export function HomeSection() {
             >
               {t("hero.connectBtn")}
             </Button>
-           
+
             {/* BOTON DE DESCARGAR CV */}
-             <Button
+            <Button
               onClick={downloadFile}
               color={ButtonColor.TRANSPARENT}
             >
-             <Download size={20} />
+              <Download size={20} />
               {t("hero.downloadBtn")}
             </Button>
 
@@ -61,12 +62,12 @@ export function HomeSection() {
         </div> */}
         <div className="flex flex-1 flex-col justify-center items-center gap-6">
           <div className="inline-block rounded-full overflow-hidden w-[256px] h-[256px] border-4 border-slate-200 border-slate-700 shadow-inner">
-            <img 
+            <img
               alt={"Angel Gamboa"}
               fetchPriority="high"
-              src="profile.webp" 
-              width={256} 
-              height={256} 
+              src="profile.webp"
+              width={256}
+              height={256}
               className="object-cover w-full h-full"
             />
           </div>

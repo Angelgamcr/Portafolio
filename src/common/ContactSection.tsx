@@ -1,7 +1,8 @@
-import { Download, Github, Linkedin, Mail, MessageCircle } from "lucide-react";
-import { useAppStore } from "@/hooks/useAppStore";
+import { Button } from "@/components/Button";
 import SectionLayout from "@/components/SectionLayout";
-import { Button, ButtonColor } from "@/components/Button";
+import { useAppStore } from "@/hooks/useAppStore";
+import { ButtonColor } from "@/types/ButtonColors";
+import { Download, Github, Linkedin, Mail, MessageCircle } from "lucide-react";
 
 interface ContactSectionProps {
   downloadFile: () => void;
@@ -81,7 +82,7 @@ export function ContactSection({ downloadFile }: ContactSectionProps) {
           <Github size={20} />
           {t("contact.github")}
         </Button>
-      
+
         {/* Boton de descargar CV */}
         <Button
           onClick={downloadFile}
@@ -152,26 +153,26 @@ export function ContactSection({ downloadFile }: ContactSectionProps) {
           </label>
         </div>
         <div className="mt-6 flex flex-col sm:flex-row justify-center gap-3">
-        <button
-          type="submit"
-          name="contactMethod"
-          value="email"
-          className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-blue-600 px-8 py-4 font-semibold text-white shadow-lg transition hover:bg-blue-700 hover:shadow-xl sm:w-auto"
-        >
-          <Mail size={20} />
-          {t("contact.form.submit")}
-        </button>
-        
-        {/* Boton de WhatsApp */}
-        <Button
-          color={ButtonColor.GREEN}
-          type="submit"
-          name="contactMethod"
-          value="whatsapp"
-        >
-          <MessageCircle size={20} />
-          {t("contact.whatsapp")}
-        </Button>
+          <button
+            type="submit"
+            name="contactMethod"
+            value="email"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-blue-600 px-8 py-4 font-semibold text-white shadow-lg transition hover:bg-blue-700 hover:shadow-xl sm:w-auto"
+          >
+            <Mail size={20} />
+            {t("contact.form.submit")}
+          </button>
+
+          {/* Boton de WhatsApp */}
+          <Button
+            color={ButtonColor.GREEN}
+            type="submit"
+            name="contactMethod"
+            value="whatsapp"
+          >
+            <MessageCircle size={20} />
+            {t("contact.whatsapp")}
+          </Button>
         </div>
       </form>
 

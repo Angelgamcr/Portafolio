@@ -1,3 +1,5 @@
+import { useActiveSection } from "@/hooks/useActiveSection";
+import { useAppStore } from "@/hooks/useAppStore";
 import {
   Github,
   Globe,
@@ -8,8 +10,6 @@ import {
   Sun,
   X,
 } from "lucide-react";
-import { useAppStore } from "@/hooks/useAppStore";
-import { useActiveSection } from "@/hooks/useActiveSection";
 
 
 export function Header() {

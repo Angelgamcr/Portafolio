@@ -1,6 +1,6 @@
-import { Rocket, Users, Zap } from "lucide-react";
-import { useAppStore } from "@/hooks/useAppStore";
 import SectionLayout from "@/components/SectionLayout";
+import { useAppStore } from "@/hooks/useAppStore";
+import { Rocket, Users, Zap } from "lucide-react";
 
 export function AboutSection() {
   const { t } = useAppStore();

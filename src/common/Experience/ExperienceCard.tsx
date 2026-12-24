@@ -1,12 +1,12 @@
 import { Badge, BadgeColors } from "@/components/Badge";
 import { useAppStore } from "@/hooks/useAppStore";
 
- interface ExperienceCard {
-    company: string;
-    role: string;
-    date: string;
-    tasks: { label1: string; label2: string }[];
-    technologies: { color: BadgeColors; label: string }[];
+interface ExperienceCard {
+  company: string;
+  role: string;
+  date: string;
+  tasks: { label1: string; label2: string }[];
+  technologies: { color: BadgeColors; label: string }[];
 }
 export const ExperienceCard = ({ company, role, date, tasks, technologies }: ExperienceCard) => {
   const { t } = useAppStore();

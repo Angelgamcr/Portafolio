@@ -1,7 +1,7 @@
-import { useAppStore } from "@/hooks/useAppStore";
 import SectionLayout from "@/components/SectionLayout";
-import { ExperienceCard } from "./ExperienceCard";
+import { useAppStore } from "@/hooks/useAppStore";
 import { EXPERIENCES } from "../../mocks/experiences.mock";
+import { ExperienceCard } from "./ExperienceCard";
 
 export function ExperienceSection() {
   const { t } = useAppStore();

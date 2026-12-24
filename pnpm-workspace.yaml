@@ -1,6 +1,13 @@
+# Control 1: Release Cooldown
+# Bloquea actualizar libreria a la ultima, dando un tiempo de prevencion
+minimumReleaseAge: 4320 # 3 dias
+
+# Control 2: Trust Policy
+trustPolicy: no-downgrade # Bloquea nueva version si la anterior tiene una version con alta seguridad
+
 overrides:
-  '@eslint/plugin-kit@<0.3.4': ^0.3.4
-  '@humanfs/node@<0.16.8': ^0.16.8
+  "@eslint/plugin-kit@<0.3.4": ^0.3.4
+  "@humanfs/node@<0.16.8": ^0.16.8
   ajv@<6.14.0: ^6.14.0
   brace-expansion@<1.1.21: ^1.1.21
   brace-expansion@>=2.0.0 <2.1.7: ^2.1.7
@@ -15,3 +22,4 @@ overrides:
   picomatch@<2.3.2: ^2.3.2
   postcss-selector-parser@<6.1.5: ^6.1.5
   yaml@>=2.0.0 <2.8.3: ^2.8.3
+  "semver": 7.8.6

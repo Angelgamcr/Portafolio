@@ -1,8 +1,8 @@
-import { useAppStore } from "@/hooks/useAppStore";
 import SectionLayout from "@/components/SectionLayout";
+import { useAppStore } from "@/hooks/useAppStore";
 
-import { SkillCard } from "./SkillCard";
 import { SKILLS } from "../../mocks/skills.mock";
+import { SkillCard } from "./SkillCard";
 
 export function SkillSection() {
   const { t } = useAppStore();

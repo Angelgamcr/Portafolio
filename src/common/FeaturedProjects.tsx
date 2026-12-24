@@ -1,12 +1,11 @@
-import { useMemo, useState } from "react";
+import SectionLayout from "@/components/SectionLayout";
+import { useAppStore } from "@/hooks/useAppStore";
 import {
   ExternalLink,
   Github,
-  LayoutGrid,
-  Search,
+  Search
 } from "lucide-react";
-import SectionLayout from "@/components/SectionLayout";
-import { useAppStore } from "@/hooks/useAppStore";
+import { useCallback, useMemo, useState } from "react";
 
 type ProjectCategory = "Web" | "Full Stack" | "APIs" | "Otros";
 
@@ -23,7 +22,7 @@ interface Project {
 }
 
 const projects: Project[] = [
-    {
+  {
     id: 1,
     name: "Huddle App",
     category: "Web",
@@ -64,28 +63,27 @@ const projects: Project[] = [
     featured: true,
   },
 ];
-
-const filters = ["Todos", "Web", "Full Stack", "APIs", "Otros"] as const;
+const filters = ["Todos", "Web", "Full Stack", "APIs", "Otros"] as const; // eslint-disable-line @typescript-eslint/no-unused-vars
 type Filter = (typeof filters)[number];
 
 export default function FeaturedProjects() {
   const { t } = useAppStore();
-  const [activeFilter, setActiveFilter] = useState<Filter>("Todos");
-  const [search, setSearch] = useState("");
+  const [activeFilter, /*setActiveFilter*/] = useState<Filter>("Todos");
+  const [search,/* setSearch*/] = useState("");
 
-  const getFilterLabel = (filter: Filter) => {
-    const labels: Record<Filter, string> = {
-      Todos: t("featured.filters.all"),
-      Web: t("featured.filters.web"),
-      "Full Stack": t("featured.filters.fullStack"),
-      APIs: t("featured.filters.apis"),
-      Otros: t("featured.filters.other"),
-    };
+  // const getFilterLabel = (filter: Filter) => {
+  //   const labels: Record<Filter, string> = {
+  //     Todos: t("featured.filters.all"),
+  //     Web: t("featured.filters.web"),
+  //     "Full Stack": t("featured.filters.fullStack"),
+  //     APIs: t("featured.filters.apis"),
+  //     Otros: t("featured.filters.other"),
+  //   };
 
-    return labels[filter];
-  };
+  //   return labels[filter];
+  // };
 
-  const getCategoryLabel = (category: ProjectCategory) => {
+  const getCategoryLabel = useCallback((category: ProjectCategory) => {
     const labels: Record<ProjectCategory, string> = {
       Web: t("featured.filters.web"),
       "Full Stack": t("featured.filters.fullStack"),
@@ -94,7 +92,7 @@ export default function FeaturedProjects() {
     };
 
     return labels[category];
-  };
+  }, [t]);
 
   const filteredProjects = useMemo(() => {
     const normalizedSearch = search.trim().toLowerCase();
@@ -119,13 +117,13 @@ export default function FeaturedProjects() {
           searchContent.includes(normalizedSearch))
       );
     });
-  }, [activeFilter, search, t]);
+  }, [activeFilter, search, t, getCategoryLabel]);
 
   return (
     <SectionLayout
       id="proyectos"
       className="bg-gradient-to-br from-slate-300/50 to-slate-300/30 transition-colors duration-300 dark:from-slate-950 dark:to-slate-900"
-      // className="bg-white dark:bg-slate-800/50 transition-colors duration-300"
+    // className="bg-white dark:bg-slate-800/50 transition-colors duration-300"
 
     >
 
