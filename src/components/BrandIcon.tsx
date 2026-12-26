@@ -6,7 +6,7 @@ export type BrandVariant = "mark" | "lockup";
 
 const BRAND_ASSETS = {
   github: {
-    label: "Perfil de GitHub",
+    label: "common.githubProfile",
     alt: "GitHub",
     mark: {
       dark: `icons/Github/GitHub_Invertocat_White_Clearspace.svg`, // tema dark -> logo blanco
@@ -18,7 +18,7 @@ const BRAND_ASSETS = {
     },
   },
   linkedin: {
-    label: "Perfil de LinkedIn",
+    label: "common.linkedinProfile",
     alt: "LinkedIn",
     mark: {
       dark: `icons/Linkedin/LI-In-Bug.png`,
@@ -48,7 +48,7 @@ export function SocialBrandButton({
   asButton = false,
   className = "",
 }: SocialBrandButtonProps) {
-  const { theme } = useAppStore();
+  const { theme, t } = useAppStore();
   const asset = BRAND_ASSETS[brand];
   const src = asset[variant][theme];
 
@@ -71,7 +71,7 @@ export function SocialBrandButton({
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={asset.label}
+      aria-label={t(asset.label)}
       className={`inline-flex items-center justify-center rounded-lg transition-colors focus-visible:outline-2 focus-visible:outline-offset-2
         ${surfaceClass}
         ${className}

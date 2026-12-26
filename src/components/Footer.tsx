@@ -14,6 +14,7 @@ export function Footer() {
 			<footer className="space-y-4">
 				<div className="flex flex-col sm:flex-row gap-2 sm:gap-6 justify-center items-center text-slate-300 dark:text-slate-400">
 					<a
+						aria-label={t("common.sendEmail")}
 						href="mailto:angelgamcr@gmail.com"
 						className="flex items-center gap-2 hover:text-white transition"
 					>

@@ -2,7 +2,7 @@ import { Language, Theme } from "@/types/types";
 import { createContext } from "react";
 
 type AppContextType = {
-  t: any;
+  t: (key: string, values?: Record<string, string | number>) => string;
   theme: Theme;
   changeTheme: (theme: Theme) => void;
   language: Language;

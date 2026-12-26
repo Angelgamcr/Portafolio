@@ -47,19 +47,27 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({
     setLanguage(lang);
   }
   // Obtiene traduccion por clave
-  function t(key: string): string {
+  function t(key: string, values?: Record<string, string | number>): string {
     const dictionary = translations[language];
     if (!dictionary) {
       console.warn(`Language "${language}" not found`);
       return key;
     }
+
+    const interpolate = (text: string) =>
+      text.replace(/\{([^{}]+)\}/g, (placeholder, variableName: string) => {
+        const value = values?.[variableName];
+        return value === undefined ? placeholder : String(value);
+      });
+
     // Si no tiene puntos → acceso directo
     if (!key.includes(".")) {
-      return dictionary[key] ?? key;
+      const value = dictionary[key];
+      return typeof value === "string" ? interpolate(value) : key;
     }
     // Acceso profundo por puntos
     const value = key.split(".").reduce((acc, part) => acc?.[part], dictionary);
-    return typeof value === "string" ? value : key;
+    return typeof value === "string" ? interpolate(value) : key;
   }
   /**************** i18n ******************/
 

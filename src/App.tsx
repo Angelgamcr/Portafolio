@@ -10,17 +10,19 @@ import { SkillSection } from "./common/Skill/SkillSection";
 import { FloatingButton } from "./components/FloatingButton";
 import { Footer } from "./components/Footer";
 import { Header } from "./components/Header";
+import { useAppStore } from "./hooks/useAppStore";
 import { downloadFile } from "./libs/downloadPDF";
 
 function App() {
   const { activeId, scrollToSection } = useActiveSection();
-
+  const { t } = useAppStore();
   return (
     <>
       <div className="relative min-h-dvh bg-gradient-to-br from-slate-50 via-white to-slate-100 dark:from-slate-900 dark:via-slate-800 dark:to-slate-900 transition-colors duration-300 ">
 
         {/* Boton flotante para escribir por WhatsApp */}
         <FloatingButton
+          ariaLabel={t("common.sendWhatsapp")}
           onClick={() =>
             window.open(
               "https://wa.me/50686456671",
@@ -34,6 +36,7 @@ function App() {
 
         {/* Boton flotante para ir al inicio */}
         <FloatingButton
+          ariaLabel={t("nav.home")}
           className={`${activeId === "home" ? "opacity-0" : "opacity-100"} transition-opacity duration-300`}
           positionClassName="right-4 bottom-20"
           onClick={() => scrollToSection("home")}

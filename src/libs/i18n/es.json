@@ -119,5 +119,14 @@
   "footer": {
     "builtWith": "Construido con React + TypeScript + Tailwind CSS + Vite.",
     "rightsReserved": "Todos los derechos reservados."
+  },
+  "common": {
+    "sendWhatsapp": "Enviar mensaje a Whatsapp",
+    "language": "Idioma",
+    "theme": "Tema",
+    "menu": "Menu",
+    "githubProfile": "Perfil de Github",
+    "linkedinProfile": "Perfil de Linkedin",
+    "sendEmail": "Enviar correo"
   }
 }

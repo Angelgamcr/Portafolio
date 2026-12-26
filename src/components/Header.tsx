@@ -72,24 +72,6 @@ export function Header() {
               >
                 {theme === "light" ? <Moon size={20} /> : <Sun size={20} />}
               </button>
-              {/* <a
-                href="https://linkedin.com/in/angelgamcr"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
-              >
-                <Linkedin size={20} />
-              </a>
-              <a
-                href="https://github.com/angelgamcr"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-slate-600 dark:text-slate-300 hover:text-slate-400 transition"
-              >
-                <Github size={20} />
-              </a> */}
-              {/* <LinkedInLogoLink href="https://linkedin.com/in/angelgamcr" />
-              <GitHubBrandLink href="https://github.com/angelgamcr" /> */}
 
               <SocialBrandButton brand="linkedin" href="https://linkedin.com/in/angelgamcr" variant="mark" />
               <SocialBrandButton brand="github" href="https://github.com/angelgamcr" variant="mark" />
@@ -99,18 +81,21 @@ export function Header() {
           {/* Mobile Menu Button */}
           <div className="md:hidden flex items-center gap-3">
             <button
+              aria-label={t("common.language")}
               onClick={toggleLanguage}
               className="text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
             >
               <Globe size={20} />
             </button>
             <button
+              aria-label={t("common.theme")}
               onClick={toggleTheme}
               className="text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
             >
               {theme === "light" ? <Moon size={20} /> : <Sun size={20} />}
             </button>
             <button
+              aria-label={t("common.menu")}
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
               className="text-slate-600 dark:text-slate-300"
             >
@@ -132,6 +117,7 @@ export function Header() {
             SECTION_IDS.map((name) =>
               <button
                 key={'mobile-section-id-' + name}
+                aria-label={t(`nav.${name}`)}
                 onClick={() => scrollToSection(name)}
                 className={`block w-full text-left hover:text-blue-600 dark:hover:text-blue-400 transition py-2${activeId === name ? 'text-blue-600 dark:text-blue-400' : 'text-slate-600 dark:text-slate-300'}`}
               >
@@ -140,28 +126,12 @@ export function Header() {
             )
           }
           <div className="flex gap-4 pt-3 border-t border-slate-200 dark:border-slate-700">
-            {/* <LinkedInLogoLink href="https://linkedin.com/in/angelgamcr" />
-            <GitHubBrandLink href="https://github.com/angelgamcr" /> */}
 
             <SocialBrandButton brand="linkedin" href="https://linkedin.com/in/angelgamcr" variant="mark" />
             <SocialBrandButton brand="github" href="https://github.com/angelgamcr" variant="mark" />
-            {/* <a
-              href="https://linkedin.com/in/angelgamcr"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 transition"
-            >
-              <Linkedin size={24} />
-            </a>
+
             <a
-              href="https://github.com/angelgamcr"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-slate-600 dark:text-slate-300 hover:text-slate-400 transition"
-            >
-              <Github size={24} />
-            </a> */}
-            <a
+              aria-label={t("common.sendEmail")}
               href="mailto:angelgamcr@gmail.com"
               className={`
                 inline-flex items-center justify-center rounded-lg transition-colors focus-visible:outline-2 focus-visible:outline-offset-2

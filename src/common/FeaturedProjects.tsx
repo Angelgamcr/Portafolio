@@ -209,7 +209,7 @@ export default function FeaturedProjects() {
                   />
                   <img
                     src={project.mobileImage}
-                    alt={`${t("featured.imageAlt")} ${t(project.name)}`}
+                    alt={`${t("featured.imageAlt", { name: project.name })}`}
                     loading="lazy"
                     className="h-[calc(100%-1.75rem)] w-full object-cover object-top transition duration-300 group-hover:scale-[1.02]"
                   />
