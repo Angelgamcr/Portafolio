@@ -1,12 +1,12 @@
 interface SectionProps extends React.ComponentPropsWithoutRef<"section"> {
   classNameDiv?: string;
-  backgroundUrl?: string;
+  backgroundClassName?: string;
   backgroundScrollable?: boolean;
 }
 
 export default function SectionLayout({
   classNameDiv = "max-w-6xl",
-  backgroundUrl,
+  backgroundClassName,
   backgroundScrollable = true,
   children,
   className = "",
@@ -16,16 +16,12 @@ export default function SectionLayout({
     <>
       <section {...props} className={`${className} py-20 px-6 relative `}>
         {/* IMAGEN DE FONDO */}
-        {backgroundUrl && (
+        {backgroundClassName && (
           <>
             <div
-              // src={backgroundUrl}
-              className={`absolute bg-[url('/${backgroundUrl}')] ${
+              className={`${backgroundClassName} absolute ${
                 backgroundScrollable ? "z-10" : "bg-fixed "
               } inset-0 bg-cover bg-center blur-sm `}
-              style={{
-                backgroundImage: `url('${backgroundUrl}')`,
-              }}
             />
             <div className="absolute inset-0 bg-black/40 z-10" />
           </>

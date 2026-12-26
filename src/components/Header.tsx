@@ -1,15 +1,14 @@
 import { useActiveSection } from "@/hooks/useActiveSection";
 import { useAppStore } from "@/hooks/useAppStore";
 import {
-  Github,
   Globe,
-  Linkedin,
   Mail,
   Menu,
   Moon,
   Sun,
   X,
 } from "lucide-react";
+import { SocialBrandButton } from "./BrandIcon";
 
 
 export function Header() {
@@ -73,7 +72,7 @@ export function Header() {
               >
                 {theme === "light" ? <Moon size={20} /> : <Sun size={20} />}
               </button>
-              <a
+              {/* <a
                 href="https://linkedin.com/in/angelgamcr"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -88,7 +87,12 @@ export function Header() {
                 className="text-slate-600 dark:text-slate-300 hover:text-slate-400 transition"
               >
                 <Github size={20} />
-              </a>
+              </a> */}
+              {/* <LinkedInLogoLink href="https://linkedin.com/in/angelgamcr" />
+              <GitHubBrandLink href="https://github.com/angelgamcr" /> */}
+
+              <SocialBrandButton brand="linkedin" href="https://linkedin.com/in/angelgamcr" variant="mark" />
+              <SocialBrandButton brand="github" href="https://github.com/angelgamcr" variant="mark" />
             </div>
           </div>
 
@@ -136,7 +140,12 @@ export function Header() {
             )
           }
           <div className="flex gap-4 pt-3 border-t border-slate-200 dark:border-slate-700">
-            <a
+            {/* <LinkedInLogoLink href="https://linkedin.com/in/angelgamcr" />
+            <GitHubBrandLink href="https://github.com/angelgamcr" /> */}
+
+            <SocialBrandButton brand="linkedin" href="https://linkedin.com/in/angelgamcr" variant="mark" />
+            <SocialBrandButton brand="github" href="https://github.com/angelgamcr" variant="mark" />
+            {/* <a
               href="https://linkedin.com/in/angelgamcr"
               target="_blank"
               rel="noopener noreferrer"
@@ -151,10 +160,13 @@ export function Header() {
               className="text-slate-600 dark:text-slate-300 hover:text-slate-400 transition"
             >
               <Github size={24} />
-            </a>
+            </a> */}
             <a
               href="mailto:angelgamcr@gmail.com"
-              className="text-slate-600 dark:text-slate-300 hover:text-green-600 dark:hover:text-green-400 transition"
+              className={`
+                inline-flex items-center justify-center rounded-lg transition-colors focus-visible:outline-2 focus-visible:outline-offset-2
+        p-3 hover:opacity-85
+                text-slate-600 dark:text-slate-300 hover:text-green-600 dark:hover:text-green-400 transition`}
             >
               <Mail size={24} />
             </a>

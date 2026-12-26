@@ -1,0 +1,81 @@
+# Caché para JS con hash (12 horas = 43200s)
+[[headers]]
+  for = "/assets/*.js"
+  [headers.values]
+    Cache-Control = "public, max-age=43200"
+    X-Content-Type-Options = "nosniff"
+
+# Caché para CSS con hash (12 horas = 43200s)
+[[headers]]
+  for = "/assets/*.css"
+  [headers.values]
+    Cache-Control = "public, max-age=43200"
+    X-Content-Type-Options = "nosniff"
+
+# Caché para imágenes locales en raíz y subcarpetas (1 hora = 3600s)
+[[headers]]
+  for = "/*.webp"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+    X-Content-Type-Options = "nosniff"
+
+[[headers]]
+  for = "/*.png"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+    X-Content-Type-Options = "nosniff"
+
+[[headers]]
+  for = "/icons/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600"
+    X-Content-Type-Options = "nosniff"
+
+# HTML siempre revalidado para evitar referencias a bundles viejos
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "no-cache, must-revalidate"
+
+# Cabeceras de seguridad globales + CSP (sin scripts de analytics)
+[[headers]]
+  for = "/*"
+  [headers.values]
+  # Evita que el navegador "adivine" (MIME sniffing) el tipo de archivo real de una respuesta.
+  # Obliga a respetar el Content-Type declarado por el servidor; reduce riesgos de XSS al impedir
+  # que una imagen o texto plano se ejecute como script o estilo.
+  X-Content-Type-Options = "nosniff"
+
+  # Impide que el sitio sea embebido dentro de <frame>, <iframe>, <embed> u <object> en cualquier origen.
+  # Mitiga ataques de clickjacking (engañar al usuario para que haga clic en controles ocultos).
+  X-Frame-Options = "DENY"
+
+  # Controla cuánta información de la URL actual se envía en la cabecera Referer al navegar:
+  # - Mismo origen (HTTPS -> HTTPS): envía URL completa.
+  # - Origen cruzado (HTTPS -> HTTPS): envía solo el origen (ej. https://ejemplo.com), sin ruta ni query.
+  # - Degradación (HTTPS -> HTTP): no envía Referer para no filtrar rutas sensibles.
+  Referrer-Policy = "strict-origin-when-cross-origin" # Si la ruta es menos segura(http) entonces solo envia el origin
+
+  # Deshabilita APIs/sensores del navegador para el documento y los frames permitidos.
+  # Aquí se bloquean cámara, micrófono y geolocalización (lista vacía () = denegado para todos).
+  Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+
+  # HTTP Strict Transport Security (HSTS): obliga a usar HTTPS en futuras visitas.
+  # - max-age=31536000: recuerda la regla durante 1 año (en segundos).
+  # - includeSubDomains: aplica también a todos los subdominios.
+  # - preload: solicita inclusión en la lista de precarga de navegadores (requiere HTTPS estable en todo el dominio).
+  Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+
+  # Content-Security-Policy (CSP): define orígenes permitidos y restringe ejecución de recursos.
+  # - default-src 'self': fallback por defecto; solo permite recursos del mismo origen.
+  # - script-src 'self': solo ejecuta JavaScript del mismo origen (bloquea inline scripts y CDNs externos).
+  # - style-src 'self' 'unsafe-inline': permite hojas de estilo del mismo origen y estilos en línea (<style>/style="").
+  # - img-src 'self' data:: permite imágenes del mismo origen y URIs data: (ej. base64/SVG embebidos).
+  # - font-src 'self': solo carga tipografías desde el mismo origen.
+  # - connect-src 'self': limita fetch, XHR, WebSockets y EventSource al mismo origen.
+  # - object-src 'none': bloquea plugins heredados (<object>, <embed>, <applet>).
+  # - base-uri 'self': restringe las URLs permitidas en la etiqueta <base> para evitar secuestro de rutas relativas.
+  # - form-action 'self': restringe el destino de envío (<form action>) al mismo origen.
+  # - frame-ancestors 'none': equivalente moderno en CSP a X-Frame-Options: DENY (bloquea ser embebido).
+  # - upgrade-insecure-requests: indica al navegador que reescriba peticiones HTTP a HTTPS antes de enviarlas.
+  Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests;"

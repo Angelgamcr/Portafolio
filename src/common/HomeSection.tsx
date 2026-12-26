@@ -16,7 +16,7 @@ export function HomeSection() {
     <SectionLayout
       id="home"
       className="relative"
-      backgroundUrl={"profileBackground01.webp"}
+      backgroundClassName="bg-[url('/profileBackground02.webp')] md:bg-[url('/profileBackground01.webp')]"
       backgroundScrollable={true}
     >
       <div className="flex flex-col-reverse md:flex-row items-center text-center md:text-start gap-6 md:gap-12">

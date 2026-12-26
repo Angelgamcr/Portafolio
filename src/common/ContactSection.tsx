@@ -1,8 +1,9 @@
+import { SocialBrandButton } from "@/components/BrandIcon";
 import { Button } from "@/components/Button";
 import SectionLayout from "@/components/SectionLayout";
 import { useAppStore } from "@/hooks/useAppStore";
 import { ButtonColor } from "@/types/ButtonColors";
-import { Download, Github, Linkedin, Mail, MessageCircle } from "lucide-react";
+import { Download, Mail, MessageCircle } from "lucide-react";
 
 interface ContactSectionProps {
   downloadFile: () => void;
@@ -63,25 +64,9 @@ export function ContactSection({ downloadFile }: ContactSectionProps) {
 
       <div className="flex flex-col sm:flex-row gap-4 justify-center">
 
-        {/* Boton de Github */}
-        <Button
-          color={ButtonColor.BLUE}
-          tag={'a'}
-          href="https://linkedin.com/in/angelgamcr"
-        >
-          <Linkedin size={20} />
-          {t("contact.linkedin")}
-        </Button>
+        <SocialBrandButton brand="linkedin" href="https://linkedin.com/in/angelgamcr" variant="lockup" asButton />
+        <SocialBrandButton brand="github" href="https://github.com/angelgamcr" variant="lockup" asButton />
 
-        {/* Boton de Github */}
-        <Button
-          color={ButtonColor.LIGHT}
-          tag={'a'}
-          href="https://github.com/angelgamcr"
-        >
-          <Github size={20} />
-          {t("contact.github")}
-        </Button>
 
         {/* Boton de descargar CV */}
         <Button

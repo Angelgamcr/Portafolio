@@ -2,7 +2,6 @@ import SectionLayout from "@/components/SectionLayout";
 import { useAppStore } from "@/hooks/useAppStore";
 import {
   ExternalLink,
-  Github,
   Search
 } from "lucide-react";
 import { useCallback, useMemo, useState } from "react";
@@ -14,7 +13,8 @@ interface Project {
   name: string;
   descriptionKey: string;
   category: ProjectCategory;
-  image: string;
+  mobileImage: string;
+  desktopImage: string;
   technologies: string[];
   demoUrl: string;
   githubUrl?: string;
@@ -27,7 +27,8 @@ const projects: Project[] = [
     name: "Huddle App",
     category: "Web",
     descriptionKey: "featured.huddleDescription",
-    image: "projects/huddle-app.png",
+    mobileImage: "projects/huddle-app-mobile.webp",
+    desktopImage: "projects/huddle-app-pc.webp",
     technologies: ["React", "TypeScript", "CSS", "Vercel", "Supabase"],
     demoUrl: "https://v0-huddle-app.vercel.app/",
     featured: true,
@@ -37,7 +38,8 @@ const projects: Project[] = [
     name: "La Pollera",
     category: "Web",
     descriptionKey: "featured.polleraDescription",
-    image: "projects/la-pollera.png",
+    mobileImage: "projects/la-pollera-mobile.webp",
+    desktopImage: "projects/la-pollera-pc.webp",
     technologies: ["React", "JavaScript", "CSS"],
     demoUrl: "https://la-pollera.netlify.app/",
     featured: true,
@@ -47,7 +49,8 @@ const projects: Project[] = [
     name: "Landing Restaurant",
     category: "Web",
     descriptionKey: "featured.landingRestaurantDescription",
-    image: "projects/landing-restaurant.png",
+    mobileImage: "projects/landing-restaurant-mobile.webp",
+    desktopImage: "projects/landing-restaurant-pc.webp",
     technologies: ["React", "JavaScript", "CSS"],
     demoUrl: "https://landing-casa-oliva.vercel.app/",
     featured: true,
@@ -57,7 +60,8 @@ const projects: Project[] = [
     name: "BizTrack",
     category: "Full Stack",
     descriptionKey: "featured.bizTrackDescription",
-    image: "projects/biztrack.png",
+    mobileImage: "projects/biztrack-mobile.webp",
+    desktopImage: "projects/biztrack-pc.webp",
     technologies: ["React", "TypeScript", "Node.js"],
     demoUrl: "https://biztrack-cr.netlify.app/",
     featured: true,
@@ -197,12 +201,19 @@ export default function FeaturedProjects() {
                     {project.demoUrl ?? t("showcase.webProjectFallback")}
                   </span>
                 </div>
-                <img
-                  src={project.image}
-                  alt={`${t("featured.imageAlt")} ${t(project.name)}`}
-                  loading="lazy"
-                  className="h-[calc(100%-1.75rem)] w-full object-cover object-top transition duration-300 group-hover:scale-[1.02]"
-                />
+                <picture>
+                  <source
+                    media="(min-width: 768px)"
+                    srcSet={project.desktopImage}
+                    type="image/webp"
+                  />
+                  <img
+                    src={project.mobileImage}
+                    alt={`${t("featured.imageAlt")} ${t(project.name)}`}
+                    loading="lazy"
+                    className="h-[calc(100%-1.75rem)] w-full object-cover object-top transition duration-300 group-hover:scale-[1.02]"
+                  />
+                </picture>
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/50 to-transparent dark:from-[#11172a]/80" />
 
                 <span className="absolute right-4 top-10 rounded-full border border-white/20 bg-violet-600 px-3 py-1 text-xs font-semibold text-white shadow-lg">
@@ -251,7 +262,12 @@ export default function FeaturedProjects() {
                       })}
                       className="flex flex-1 items-center justify-center gap-2 rounded-full border border-slate-300 px-3 py-3 text-xs font-bold text-slate-700 transition-all hover:border-violet-400 hover:bg-violet-500/10 dark:border-white/20 dark:text-white"
                     >
-                      <Github size={15} />
+                      <img
+                        src={`icons/Github/GitHub_Invertocat_White_Clearspace.svg`}
+                        alt={'GitHub'}
+                        className={`h-6 w-6 min-h-[21px] min-w-[21px] object-contain`}
+                        decoding="async"
+                      />
                       {t("featured.code")}
                     </a>
                   )}

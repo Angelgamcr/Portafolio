@@ -4,144 +4,162 @@
     <meta charset="UTF-8" />
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
+    <!-- <link href="/src/index.css" rel="stylesheet" /> -->
     <!-- Título y Descripción para Google -->
-    <title>Angel Gamboa | Software Engineer & Full Stack Developer</title>
-    <meta 
-      name="description" 
-      content="Portafolio de Angel Gamboa, Ingeniero en Computación y Full Stack Developer. Proyectos en React, TypeScript, Node.js y Java Spring Boot." 
+    <title>Angel Gamboa Cruz | Software Engineer</title>
+    <meta
+      name="description"
+      content="Portafolio de Angel Gamboa Cruz, Ingeniero en Computación. Proyectos en React, TypeScript, Node.js y Java Spring Boot."
     />
-    
+
     <meta name="author" content="Angel Gamboa Cruz" />
     <meta name="robots" content="index, follow" />
-    
+
     <!-- URL Canónica -->
     <link rel="canonical" href="https://angelgamcr.github.io/Portafolio/" />
-    
-    <!-- Íconos (ruta relativa para que funcione en /Portafolio/) -->
-    <link rel="icon" type="image/png" sizes="192x192" href="/Portafolio/favicon.png" />
-    <link rel="apple-touch-icon" sizes="192x192" href="/Portafolio/favicon.png" />
 
-    <!-- Carga background al cargar html para no esperar los estilos y mejorar Search Google Console -->
-    <link rel="preload" as="image" href="/Portafolio/profileBackground01.webp" type="image/webp" />
+    <!-- Íconos (ruta relativa para que funcione en /Portafolio/) -->
+    <link rel="icon" type="image/png" sizes="192x192" href="favicon.png" />
+    <link rel="apple-touch-icon" sizes="192x192" href="favicon.png" />
+
+    <!-- Preload responsive del fondo para evitar cargar la imagen pesada en móviles -->
+    <link
+      rel="preload"
+      as="image"
+      href="profileBackground02.webp"
+      type="image/webp"
+      media="(max-width: 767.98px)"
+    />
+    <link
+      rel="preload"
+      as="image"
+      href="profileBackground01.webp"
+      type="image/webp"
+      media="(min-width: 768px)"
+    />
 
     <!-- Open Graph (Vista previa al compartir en LinkedIn, WhatsApp, etc.) -->
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="Angel Gamboa" />
-    <meta property="og:title" content="Angel Gamboa | Software Engineer &amp; Full Stack Web Developer" />
+    <meta property="og:site_name" content="Angel Gamboa Cruz" />
+    <meta property="og:title" content="Angel Gamboa Cruz | Software Engineer" />
     <meta
       property="og:description"
-      content="Portafolio profesional de Angel Gamboa, Ingeniero en Software y Desarrollador Web Full Stack en Costa Rica especializado en React, TypeScript, Node.js y Java Spring Boot"
+      content="Portafolio profesional de Angel Gamboa, Ingeniero en Software en Costa Rica especializado en React, TypeScript, Node.js y Java Spring Boot"
     />
 
-    
-    <meta property="og:url" content="https://angelgamcr.github.io/Portafolio/" />
-    <meta property="og:image" content="https://angelgamcr.github.io/Portafolio/logo.png" />
+    <meta
+      property="og:url"
+      content="https://angelgamcr.github.io/Portafolio/"
+    />
+    <meta
+      property="og:image"
+      content="https://angelgamcr.github.io/Portafolio/profile.png"
+    />
 
     <meta property="og:locale" content="es_CR" />
     <meta property="og:locale:alternate" content="en_US" />
 
-    
     <!-- Nombre del sitio para Google Search -->
     <script type="application/ld+json">
-        {
-          "@context": "https://schema.org",
-          "@graph": [
-            {
-              "@type": "ProfilePage",
-              "@id": "https://angelgamcr.github.io/Portafolio/#profilepage",
-              "url": "https://angelgamcr.github.io/Portafolio/",
-              "name": "Angel Gamboa | Software Engineer & Full Stack Web Developer",
-              "inLanguage": ["es", "en"],
-              "isPartOf": {
-                "@id": "https://angelgamcr.github.io/Portafolio/#website"
-              },
-              "mainEntity": {
-                "@id": "https://angelgamcr.github.io/Portafolio/#person"
-              },
-              "about": {
-                "@id": "https://angelgamcr.github.io/Portafolio/#person"
-              },
-              "dateModified": "2026-11-29T21:49:00-06:00"
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "ProfilePage",
+            "@id": "https://angelgamcr.github.io/Portafolio/#profilepage",
+            "url": "https://angelgamcr.github.io/Portafolio/",
+            "name": "Angel Gamboa Cruz | Software Engineer",
+            "inLanguage": ["es", "en"],
+            "isPartOf": {
+              "@id": "https://angelgamcr.github.io/Portafolio/#website"
             },
-            {
-              "@type": "Person",
-              "@id": "https://angelgamcr.github.io/Portafolio/#person",
-              "name": "Angel Gamboa",
-              "givenName": "Angel",
-              "familyName": "Gamboa",
-              "alternateName": [
-                "Angel Gamboa",
-                "Ángel Jesús Gamboa Cruz",
-                "Angel Jesus Gamboa Cruz",
-                "angelgamcr"
-              ],
-              "url": "https://angelgamcr.github.io/Portafolio/",
-              "mainEntityOfPage": {
-                "@id": "https://angelgamcr.github.io/Portafolio/#profilepage"
-              },
-              "image": "https://angelgamcr.github.io/Portafolio/profile.webp",
-              "description": "Portafolio profesional de Angel Gamboa, Ingeniero en Software y Desarrollador Web Full Stack en Costa Rica especializado en React, TypeScript, Node.js y Java Spring Boot.",
-              "jobTitle": [
-                "Ingeniero en Computación",
-                "Software Engineer",
-                "Full Stack Web Developer"
-              ],
-              "knowsLanguage": [
-                {
-                  "@type": "Language",
-                  "name": "Spanish",
-                  "alternateName": "es"
-                },
-                {
-                  "@type": "Language",
-                  "name": "English",
-                  "alternateName": "en"
-                }
-              ],
-              "knowsAbout": [
-                "Full Stack Web Development",
-                "Software Engineering",
-                "React",
-                "TypeScript",
-                "Node.js",
-                "Java Spring Boot",
-                "PostgreSQL",
-                "SQL Server"
-              ],
-              "alumniOf": {
-                "@type": "CollegeOrUniversity",
-                "name": "Instituto Tecnológico de Costa Rica",
-                "sameAs": "https://www.tec.ac.cr/"
-              },
-              "nationality": {
-                "@type": "Country",
-                "name": "Costa Rica"
-              },
-              "sameAs": [
-                "https://github.com/angelgamcr",
-                "https://www.linkedin.com/in/angelgamcr"
-              ]
+            "mainEntity": {
+              "@id": "https://angelgamcr.github.io/Portafolio/#person"
             },
-            {
-              "@type": "WebSite",
-              "@id": "https://angelgamcr.github.io/Portafolio/#website",
-              "url": "https://angelgamcr.github.io/Portafolio/",
-              "name": "Angel Gamboa",
-              "alternateName": [
-                "Angel Gamboa",
-                "Ángel Gamboa - Portafolio"
-              ],
-              "inLanguage": ["es", "en"],
-              "publisher": {
-                "@id": "https://angelgamcr.github.io/Portafolio/#person"
+            "about": {
+              "@id": "https://angelgamcr.github.io/Portafolio/#person"
+            },
+            "dateModified": "2026-11-29T21:49:00-06:00"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://angelgamcr.github.io/Portafolio/#person",
+            "name": "Angel Gamboa Cruz",
+            "givenName": "Angel",
+            "familyName": "Gamboa Cruz",
+            "alternateName": [
+              "Angel Gamboa",
+              "Ángel Gamboa Cruz",
+              "Ing. Angel Gamboa Cruz",
+              "angelgamcr"
+            ],
+            "url": "https://angelgamcr.github.io/Portafolio/",
+            "mainEntityOfPage": {
+              "@id": "https://angelgamcr.github.io/Portafolio/#profilepage"
+            },
+            "image": "https://angelgamcr.github.io/Portafolio/profile.webp",
+            "description": "Portafolio profesional de Angel Gamboa Cruz, Ingeniero en Software en Costa Rica especializado en React, TypeScript, Node.js y Java Spring Boot.",
+            "jobTitle": [
+              "Ingeniero en Computación",
+              "Software Engineer",
+              "Full Stack Web Developer"
+            ],
+            "knowsLanguage": [
+              {
+                "@type": "Language",
+                "name": "Spanish",
+                "alternateName": "es"
               },
-              "author": {
-                "@id": "https://angelgamcr.github.io/Portafolio/#person"
+              {
+                "@type": "Language",
+                "name": "English",
+                "alternateName": "en"
               }
+            ],
+            "knowsAbout": [
+              "Full Stack Web Development",
+              "Software Engineering",
+              "React",
+              "TypeScript",
+              "Node.js",
+              "Java Spring Boot",
+              "PostgreSQL",
+              "SQL Server"
+            ],
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "Instituto Tecnológico de Costa Rica",
+              "sameAs": "https://www.tec.ac.cr/"
+            },
+            "nationality": {
+              "@type": "Country",
+              "name": "Costa Rica"
+            },
+            "sameAs": [
+              "https://github.com/angelgamcr",
+              "https://www.linkedin.com/in/angelgamcr"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://angelgamcr.github.io/Portafolio/#website",
+            "url": "https://angelgamcr.github.io/Portafolio/",
+            "name": "Angel Gamboa Cruz",
+            "alternateName": [
+              "Angel Gamboa",
+              "Angel Gamboa Cruz",
+              "Ángel Gamboa Cruz - Portafolio"
+            ],
+            "inLanguage": ["es", "en"],
+            "publisher": {
+              "@id": "https://angelgamcr.github.io/Portafolio/#person"
+            },
+            "author": {
+              "@id": "https://angelgamcr.github.io/Portafolio/#person"
             }
-          ]
-        }
+          }
+        ]
+      }
     </script>
   </head>
   <body>
