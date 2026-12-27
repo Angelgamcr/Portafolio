@@ -1,5 +1,5 @@
 import { useActiveSection } from "@/hooks/useActiveSection";
-import { ArrowUp, MessageCircle } from "lucide-react";
+import { ArrowUp } from "lucide-react";
 import { AboutSection } from "./common/AboutSection";
 import { ContactSection } from "./common/ContactSection";
 import { EducationSection } from "./common/EducationSection";
@@ -23,6 +23,7 @@ function App() {
         {/* Boton flotante para escribir por WhatsApp */}
         <FloatingButton
           ariaLabel={t("common.sendWhatsapp")}
+          classButton="border border-green-200 bg-green-50 shadow-green-500/20 hover:border-green-300 hover:bg-green-100 hover:shadow-green-500/30 dark:border-green-700 dark:bg-slate-800 dark:shadow-green-400/10 dark:hover:border-green-600 dark:hover:bg-slate-700"
           onClick={() =>
             window.open(
               "https://wa.me/50686456671",
@@ -31,7 +32,14 @@ function App() {
             )
           }
         >
-          <MessageCircle size={24} className="text-white dark:text-slate-200" />
+          <img
+            src={"/icons/whatsapp/whatsapp_logo.svg"}
+            alt={"Whatsapp"}
+            width={32}
+            height={32}
+            // className={`${imgSizeClass} ${size}`}
+            decoding="async"
+          />
         </FloatingButton>
 
         {/* Boton flotante para ir al inicio */}

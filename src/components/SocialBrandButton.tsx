@@ -8,12 +8,13 @@ const BRAND_ASSETS = {
   github: {
     label: "common.githubProfile",
     alt: "GitHub",
-    size: "h-8 w-8 min-w-8 min-h-8",
     mark: {
+      size: "h-8 w-8 min-w-8 min-h-8",
       dark: `icons/github/GitHub_Invertocat_White_Clearspace.svg`, // tema dark -> logo blanco
       light: `icons/github/GitHub_Invertocat_Black_Clearspace.svg`, // tema white -> logo oscuro
     },
     lockup: {
+      size: "h-6 w-6 min-w-6 min-h-6",
       dark: `icons/github/GitHub_Lockup_White_Clearspace.svg`,
       light: `icons/github/GitHub_Lockup_Black_Clearspace.svg`,
     },
@@ -21,12 +22,13 @@ const BRAND_ASSETS = {
   linkedin: {
     label: "common.linkedinProfile",
     alt: "LinkedIn",
-    size: "h-7 w-7 min-w-7 min-h-7",
     mark: {
+      size: "h-7 w-7 min-w-7 min-h-7",
       dark: `icons/linkedin/LI-In-Bug.png`,
       light: `icons/linkedin/LI-In-Bug.png`,
     },
     lockup: {
+      size: "h-5 w-5 min-w-5 min-h-5",
       dark: `icons/linkedin/LI-Logo.png`,
       light: `icons/linkedin/LI-Logo.png`,
     },
@@ -52,7 +54,7 @@ export function SocialBrandButton({
 }: SocialBrandButtonProps) {
   const { theme, t } = useAppStore();
   const asset = BRAND_ASSETS[brand];
-  const size = BRAND_ASSETS[brand].size;
+  const size = asset[variant].size;
   const src = asset[variant][theme];
 
   // Reglas de marca aplicadas:

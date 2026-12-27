@@ -12,9 +12,10 @@ interface ButtonProps {
     href?: string,
     name?: string,
     value?: string,
+    className?: string,
 }
 
-export function Button({ children, tag = "button", type = "button", onClick, href, color, name, value }: ButtonProps) {
+export function Button({ children, tag = "button", type = "button", onClick, href, color, name, value, className }: ButtonProps) {
 
     return (
         <>
@@ -24,7 +25,7 @@ export function Button({ children, tag = "button", type = "button", onClick, hre
                     target="_blank"
                     rel="noopener noreferrer"
                     className={`${color ? color : ButtonColor.BLUE} 
-                        px-8 py-4 rounded-lg font-semibold transition shadow-lg hover:shadow-xl flex items-center justify-center gap-2`}
+                        px-8 py-4 rounded-lg font-semibold transition shadow-lg hover:shadow-xl flex items-center justify-center gap-2 ${className ?? ""}`}
                 >
                     {children}
                 </a>
@@ -35,7 +36,7 @@ export function Button({ children, tag = "button", type = "button", onClick, hre
                     name={name}
                     value={value}
                     className={`${color ? color : ButtonColor.LIGHT} 
-                         px-8 py-3 rounded-lg font-semibold transition flex items-center justify-center gap-2 transition shadow-lg hover:shadow-xl`}
+                         px-8 py-3 rounded-lg font-semibold flex items-center justify-center gap-2 transition shadow-lg hover:shadow-xl ${className ?? ""}`}
                 >
                     {children}
                 </button>

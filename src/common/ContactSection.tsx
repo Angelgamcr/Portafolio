@@ -3,7 +3,7 @@ import SectionLayout from "@/components/SectionLayout";
 import { SocialBrandButton } from "@/components/SocialBrandButton";
 import { useAppStore } from "@/hooks/useAppStore";
 import { ButtonColor } from "@/types/ButtonColors";
-import { Download, Mail, MessageCircle } from "lucide-react";
+import { Download, Mail } from "lucide-react";
 
 interface ContactSectionProps {
   downloadFile: () => void;
@@ -45,8 +45,11 @@ export function ContactSection({ downloadFile }: ContactSectionProps) {
     }
 
     const mailto = `subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    console.log(mailto);
-    window.location.href = `mailto:angelgamcr@gmail.com?${mailto}`;
+    window.open(
+      `mailto:angelgamcr@gmail.com?${mailto}`,
+      "_blank",
+      "noopener,noreferrer"
+    );
   }
 
   return (
@@ -138,24 +141,34 @@ export function ContactSection({ downloadFile }: ContactSectionProps) {
           </label>
         </div>
         <div className="mt-6 flex flex-col sm:flex-row justify-center gap-3">
-          <button
+          <Button
             type="submit"
             name="contactMethod"
+            aria-label="Email"
             value="email"
-            className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-blue-600 px-8 py-4 font-semibold text-white shadow-lg transition hover:bg-blue-700 hover:shadow-xl sm:w-auto"
+            color={ButtonColor.BLUE}
+            className="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-blue-600 px-8 py-3.5 font-semibold text-white shadow-md outline-none transition-all duration-200 hover:-translate-y-0.5 hover:bg-blue-700 hover:shadow-lg focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2 active:translate-y-0 dark:bg-blue-500 dark:hover:bg-blue-400 dark:focus-visible:ring-blue-400 dark:focus-visible:ring-offset-slate-800 sm:w-auto sm:flex-1"
           >
             <Mail size={20} />
             {t("contact.form.submit")}
-          </button>
+          </Button>
 
           {/* Boton de WhatsApp */}
           <Button
-            color={ButtonColor.GREEN}
+            color={ButtonColor.LIGHT}
             type="submit"
             name="contactMethod"
             value="whatsapp"
+            className="flex w-full items-center justify-center border border-green-200 !bg-green-50 !text-green-800 !shadow-md outline-none hover:-translate-y-0.5 hover:!border-green-300 hover:!bg-green-100 hover:!shadow-lg focus-visible:ring-2 focus-visible:ring-green-500 focus-visible:ring-offset-2 active:translate-y-0 dark:!border-green-700 dark:!bg-green-950 dark:!text-green-200 dark:hover:!border-green-600 dark:hover:!bg-green-900 dark:focus-visible:ring-green-400 dark:focus-visible:ring-offset-slate-800 sm:w-auto sm:flex-1"
           >
-            <MessageCircle size={20} />
+            <img
+              src={"/icons/whatsapp/whatsapp_logo.svg"}
+              alt={'Whatsapp'}
+              width={24}
+              height={24}
+              // className={`${imgSizeClass} ${size}`}
+              decoding="async"
+            />
             {t("contact.whatsapp")}
           </Button>
         </div>
