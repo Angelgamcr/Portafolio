@@ -78,4 +78,5 @@
   # - form-action 'self': restringe el destino de envío (<form action>) al mismo origen.
   # - frame-ancestors 'none': equivalente moderno en CSP a X-Frame-Options: DENY (bloquea ser embebido).
   # - upgrade-insecure-requests: indica al navegador que reescriba peticiones HTTP a HTTPS antes de enviarlas.
-  Content-Security-Policy = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests;"
+  # TODO: COMENTADAS: script-src 'self'; style-src 'self' 'unsafe-inline';
+  Content-Security-Policy = "default-src 'self';  img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'none'; upgrade-insecure-requests;"
