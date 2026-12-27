@@ -1,6 +1,6 @@
-import { SocialBrandButton } from "@/components/BrandIcon";
 import { Button } from "@/components/Button";
 import SectionLayout from "@/components/SectionLayout";
+import { SocialBrandButton } from "@/components/SocialBrandButton";
 import { useAppStore } from "@/hooks/useAppStore";
 import { ButtonColor } from "@/types/ButtonColors";
 import { Download, Mail, MessageCircle } from "lucide-react";

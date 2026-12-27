@@ -8,7 +8,7 @@ import {
   Sun,
   X,
 } from "lucide-react";
-import { SocialBrandButton } from "./BrandIcon";
+import { SocialBrandButton } from "./SocialBrandButton";
 
 
 export function Header() {
@@ -72,9 +72,10 @@ export function Header() {
               >
                 {theme === "light" ? <Moon size={20} /> : <Sun size={20} />}
               </button>
-
-              <SocialBrandButton brand="linkedin" href="https://linkedin.com/in/angelgamcr" variant="mark" />
-              <SocialBrandButton brand="github" href="https://github.com/angelgamcr" variant="mark" />
+              <div className="flex">
+                <SocialBrandButton brand="linkedin" href="https://linkedin.com/in/angelgamcr" variant="mark" />
+                <SocialBrandButton brand="github" href="https://github.com/angelgamcr" variant="mark" />
+              </div>
             </div>
           </div>
 

@@ -8,6 +8,7 @@ const BRAND_ASSETS = {
   github: {
     label: "common.githubProfile",
     alt: "GitHub",
+    size: "h-8 w-8 min-w-8 min-h-8",
     mark: {
       dark: `icons/Github/GitHub_Invertocat_White_Clearspace.svg`, // tema dark -> logo blanco
       light: `icons/Github/GitHub_Invertocat_Black_Clearspace.svg`, // tema white -> logo oscuro
@@ -20,6 +21,7 @@ const BRAND_ASSETS = {
   linkedin: {
     label: "common.linkedinProfile",
     alt: "LinkedIn",
+    size: "h-7 w-7 min-w-7 min-h-7",
     mark: {
       dark: `icons/Linkedin/LI-In-Bug.png`,
       light: `icons/Linkedin/LI-In-Bug.png`,
@@ -50,6 +52,7 @@ export function SocialBrandButton({
 }: SocialBrandButtonProps) {
   const { theme, t } = useAppStore();
   const asset = BRAND_ASSETS[brand];
+  const size = BRAND_ASSETS[brand].size;
   const src = asset[variant][theme];
 
   // Reglas de marca aplicadas:
@@ -58,11 +61,11 @@ export function SocialBrandButton({
   // - GitHub: Invertocat o lockup sin distorsionar proporciones.
   const imgSizeClass =
     variant === "lockup"
-      ? "h-6 min-h-[21px] w-auto object-contain"
-      : "h-6 w-6 min-h-[21px] min-w-[21px] object-contain";
+      ? "w-auto object-contain"
+      : "object-contain";
 
   const surfaceClass = asButton
-    ? "border border-neutral-300 bg-white hover:bg-neutral-100 dark:border-neutral-700 dark:bg-neutral-900 dark:hover:bg-neutral-800 px-4 py-2.5"
+    ? "border-2 border-neutral-300 bg-white hover:bg-neutral-100 dark:border-neutral-700 dark:bg-neutral-900 dark:hover:bg-neutral-800 p-2"
     : // Área de respeto (clear space) para el modo solo logo
     "p-3 hover:opacity-85";
 
@@ -73,14 +76,16 @@ export function SocialBrandButton({
       rel="noopener noreferrer"
       aria-label={t(asset.label)}
       className={`inline-flex items-center justify-center rounded-lg transition-colors focus-visible:outline-2 focus-visible:outline-offset-2
-        ${surfaceClass}
+        ${surfaceClass} 
         ${className}
         `}
     >
       <img
         src={src}
         alt={asset.alt}
-        className={imgSizeClass}
+        // width={20}
+        // height={20}
+        className={`${imgSizeClass} ${size}`}
         decoding="async"
       />
     </a>
