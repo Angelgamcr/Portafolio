@@ -10,12 +10,12 @@ const BRAND_ASSETS = {
     alt: "GitHub",
     size: "h-8 w-8 min-w-8 min-h-8",
     mark: {
-      dark: `icons/Github/GitHub_Invertocat_White_Clearspace.svg`, // tema dark -> logo blanco
-      light: `icons/Github/GitHub_Invertocat_Black_Clearspace.svg`, // tema white -> logo oscuro
+      dark: `icons/github/GitHub_Invertocat_White_Clearspace.svg`, // tema dark -> logo blanco
+      light: `icons/github/GitHub_Invertocat_Black_Clearspace.svg`, // tema white -> logo oscuro
     },
     lockup: {
-      dark: `icons/Github/GitHub_Lockup_White_Clearspace.svg`,
-      light: `icons/Github/GitHub_Lockup_Black_Clearspace.svg`,
+      dark: `icons/github/GitHub_Lockup_White_Clearspace.svg`,
+      light: `icons/github/GitHub_Lockup_Black_Clearspace.svg`,
     },
   },
   linkedin: {
@@ -23,12 +23,12 @@ const BRAND_ASSETS = {
     alt: "LinkedIn",
     size: "h-7 w-7 min-w-7 min-h-7",
     mark: {
-      dark: `icons/Linkedin/LI-In-Bug.png`,
-      light: `icons/Linkedin/LI-In-Bug.png`,
+      dark: `icons/linkedin/LI-In-Bug.png`,
+      light: `icons/linkedin/LI-In-Bug.png`,
     },
     lockup: {
-      dark: `icons/Linkedin/LI-Logo.png`,
-      light: `icons/Linkedin/LI-Logo.png`,
+      dark: `icons/linkedin/LI-Logo.png`,
+      light: `icons/linkedin/LI-Logo.png`,
     },
   },
 } as const;
